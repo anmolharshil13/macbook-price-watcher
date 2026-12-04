@@ -68,5 +68,16 @@
     "retailer": "amazon",
     "url": "https://www.amazon.in/dp/B0GR1C18B7",
     "ts": "2026-11-25T19:16:05+00:00"
+  },
+  {
+    "type": "drop",
+    "title": "📉 Price drop",
+    "message": "Flipkart: ₹1,99,990 → ₹1,87,990 (−₹12,000) · ₹2,990 above target",
+    "priority": 4,
+    "retailer": "flipkart",
+    "price": 187990.0,
+    "previous": 199990.0,
+    "url": "https://www.flipkart.com/apple-macbook-air-m5-2026-m5-24-gb-1-tb-ssd-tahoe-mdhk4hn-a/p/itm81706d46d2612?pid=COMHZQX4GRPZZEU3",
+    "ts": "2026-12-04T09:41:17+00:00"
   }
 ]
