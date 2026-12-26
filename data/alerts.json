@@ -95,5 +95,16 @@
     "retailer": "amazon",
     "url": "https://www.amazon.in/dp/B0GR1C18B7",
     "ts": "2026-12-26T09:58:48+00:00"
+  },
+  {
+    "type": "drop",
+    "title": "📉 Price drop",
+    "message": "Vijay Sales: ₹1,92,990 → ₹1,88,890 (−₹4,100) · ₹3,890 above target",
+    "priority": 4,
+    "retailer": "vijaysales",
+    "price": 188890.0,
+    "previous": 192990.0,
+    "url": "https://www.vijaysales.com/p/258895/apple-macbook-air-m5-chip-24gb-ram-1tb-ssd-13-liquid-retina-display-10-core-cpu-and-10-core-gpu-midnight-mdhg4hn-a",
+    "ts": "2026-12-26T21:50:34+00:00"
   }
 ]
