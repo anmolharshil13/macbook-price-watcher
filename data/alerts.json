@@ -106,5 +106,13 @@
     "previous": 192990.0,
     "url": "https://www.vijaysales.com/p/258895/apple-macbook-air-m5-chip-24gb-ram-1tb-ssd-13-liquid-retina-display-10-core-cpu-and-10-core-gpu-midnight-mdhg4hn-a",
     "ts": "2026-12-26T21:50:34+00:00"
+  },
+  {
+    "type": "health",
+    "title": "Checker needs attention",
+    "message": "Amazon India: last 4 checks unverified (HTTP 503: retailer blocked the cloud checker). Check the URL in Settings.",
+    "retailer": "amazon",
+    "url": "https://www.amazon.in/dp/B0GR1C18B7",
+    "ts": "2026-12-29T07:07:23+00:00"
   }
 ]
