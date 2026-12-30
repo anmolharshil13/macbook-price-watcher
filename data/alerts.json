@@ -114,5 +114,13 @@
     "retailer": "amazon",
     "url": "https://www.amazon.in/dp/B0GR1C18B7",
     "ts": "2026-12-29T07:07:23+00:00"
+  },
+  {
+    "type": "health",
+    "title": "Checker needs attention",
+    "message": "Amazon India: last 4 checks unverified (HTTP 503: retailer blocked the cloud checker). Check the URL in Settings.",
+    "retailer": "amazon",
+    "url": "https://www.amazon.in/dp/B0GR1C18B7",
+    "ts": "2026-12-30T23:38:06+00:00"
   }
 ]
