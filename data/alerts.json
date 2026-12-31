@@ -122,5 +122,16 @@
     "retailer": "amazon",
     "url": "https://www.amazon.in/dp/B0GR1C18B7",
     "ts": "2026-12-30T23:38:06+00:00"
+  },
+  {
+    "type": "drop",
+    "title": "📉 Price drop",
+    "message": "Amazon India: ₹1,92,990 → ₹1,88,900 (−₹4,090) · ₹3,900 above target",
+    "priority": 4,
+    "retailer": "amazon",
+    "price": 188900.0,
+    "previous": 192990.0,
+    "url": "https://www.amazon.in/dp/B0GR1C18B7",
+    "ts": "2026-12-31T06:22:02+00:00"
   }
 ]
